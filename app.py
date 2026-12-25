@@ -32,8 +32,10 @@ def index():
 @app.post("/")
 def detect():
     f = request.files.get("img")
-    ext = Path(f.filename or "").suffix.lower()
-    if not f or ext not in (".jpg", ".jpeg", ".png", ".bmp"):
+    if f is None or not f.filename:
+        return "请选择图片", 400
+    ext = Path(f.filename).suffix.lower()
+    if ext not in (".jpg", ".jpeg", ".png", ".bmp"):
         return "请上传 jpg / png / bmp 图片", 400
     name = uuid.uuid4().hex + ext
     src = UPLOAD / name
