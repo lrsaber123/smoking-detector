@@ -1,0 +1,7 @@
+# Python 3.10 --- smoke-yolo 环境
+# PyTorch 要从官方 cu126 索引单独装：
+#   python -m pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
+# 下面这些从普通的 PyPI / 清华镜像装即可：
+ultralytics==8.4.254
+flask==3.1.3
+opencv-python==5.1.0

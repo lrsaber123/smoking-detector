@@ -1,0 +1,15 @@
+# Large files and generated results
+runs/
+uploads/
+datasets/
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
